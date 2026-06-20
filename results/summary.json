@@ -1,0 +1,38 @@
+{
+  "aggregation": "pass@2 model cascade",
+  "primary_model": "anthropic/claude-opus-4-7",
+  "fallback_model": "openai/gpt-5.5-pro",
+  "fallback_trigger": "on tasks where the primary model did not produce a scored-correct answer; one re-attempt with fallback",
+  "browser_use_provider": "Lightcone by Tzafon (tzafon.northstar-cua-fast-1.6) for rendered pages, interaction, video, and visual inspection",
+  "run_dates": {
+    "L1": "2026-06-14",
+    "L2": "2026-05-13",
+    "L3": "2026-05-14"
+  },
+  "scorer": "GAIA validation scorer with primary-source review for scoreability and answer correctness",
+  "levels": {
+    "L1": {
+      "correct": 49,
+      "denom": 53,
+      "pct": 92.5,
+      "cascade_used": 6
+    },
+    "L2": {
+      "correct": 81,
+      "denom": 85,
+      "pct": 95.3,
+      "cascade_used": 18
+    },
+    "L3": {
+      "correct": 19,
+      "denom": 26,
+      "pct": 73.1,
+      "cascade_used": 12
+    }
+  },
+  "totals": {
+    "correct": 149,
+    "denom": 164,
+    "pct": 90.85
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "agent_framework": "xpander.ai",
+  "agent_engine": "Agno",
+  "primary_model": {
+    "provider": "anthropic",
+    "name": "claude-opus-4-7",
+    "reasoning_effort": "medium"
+  },
+  "fallback_model": {
+    "provider": "openai",
+    "name": "gpt-5.5-pro",
+    "reasoning_effort": "xhigh"
+  },
+  "browser_use_provider": {
+    "name": "Lightcone",
+    "vendor": "Tzafon",
+    "model": "tzafon.northstar-cua-fast-1.6",
+    "use": "rendered pages, interactive flows, video playback, and visual inspection"
+  },
+  "prompt_caching": false,
+  "plan_mode_enabled": true,
+  "tool_count_at_run_time": 24
+}
